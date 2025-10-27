@@ -1,0 +1,156 @@
+[
+  {
+    "handwriting_detected": false,
+    "handwritten_text": "",
+    "confidence": 0,
+    "frame": "frame_0001.jpg",
+    "timestamp": 0.0
+  },
+  {
+    "handwriting_detected": false,
+    "handwritten_text": "",
+    "confidence": 0,
+    "frame": "frame_0002.jpg",
+    "timestamp": 0.2
+  },
+  {
+    "handwriting_detected": false,
+    "handwritten_text": "",
+    "confidence": 0,
+    "frame": "frame_0003.jpg",
+    "timestamp": 0.4
+  },
+  {
+    "handwriting_detected": false,
+    "handwritten_text": "",
+    "confidence": 0,
+    "frame": "frame_0004.jpg",
+    "timestamp": 0.6000000000000001
+  },
+  {
+    "handwriting_detected": false,
+    "handwritten_text": "",
+    "confidence": 0,
+    "frame": "frame_0005.jpg",
+    "timestamp": 0.8
+  },
+  {
+    "handwriting_detected": true,
+    "handwritten_text": "MiniCPM-V4.5 8B\nSee Sharp\nSee Fast\nSee More",
+    "confidence": 0.95,
+    "frame": "frame_0006.jpg",
+    "timestamp": 1.0
+  },
+  {
+    "handwriting_detected": true,
+    "handwritten_text": "I'm V Short Fast More",
+    "confidence": 0.95,
+    "frame": "frame_0007.jpg",
+    "timestamp": 1.2000000000000002
+  },
+  {
+    "handwriting_detected": true,
+    "handwritten_text": "M",
+    "confidence": 0.95,
+    "frame": "frame_0008.jpg",
+    "timestamp": 1.4000000000000001
+  },
+  {
+    "handwriting_detected": true,
+    "handwritten_text": "ee",
+    "confidence": 0.95,
+    "frame": "frame_0009.jpg",
+    "timestamp": 1.6
+  },
+  {
+    "handwriting_detected": false,
+    "handwritten_text": "",
+    "confidence": 0,
+    "frame": "frame_0010.jpg",
+    "timestamp": 1.8
+  },
+  {
+    "handwriting_detected": false,
+    "handwritten_text": "",
+    "confidence": 0,
+    "frame": "frame_0011.jpg",
+    "timestamp": 2.0
+  },
+  {
+    "handwriting_detected": false,
+    "handwritten_text": "",
+    "confidence": 0,
+    "frame": "frame_0012.jpg",
+    "timestamp": 2.2
+  },
+  {
+    "handwriting_detected": true,
+    "handwritten_text": "Jimmie's Halloween Costume - Robin",
+    "confidence": 0.95,
+    "frame": "frame_0013.jpg",
+    "timestamp": 2.4000000000000004
+  },
+  {
+    "handwriting_detected": true,
+    "handwritten_text": "Controllable Hybrid Fast/Deep Thinking",
+    "confidence": 0.95,
+    "frame": "frame_0014.jpg",
+    "timestamp": 2.6
+  },
+  {
+    "handwriting_detected": false,
+    "handwritten_text": "",
+    "confidence": 0,
+    "frame": "frame_0015.jpg",
+    "timestamp": 2.8000000000000003
+  },
+  {
+    "handwriting_detected": false,
+    "handwritten_text": "",
+    "confidence": 0,
+    "frame": "frame_0016.jpg",
+    "timestamp": 3.0
+  },
+  {
+    "handwriting_detected": false,
+    "handwritten_text": "",
+    "confidence": 0,
+    "frame": "frame_0017.jpg",
+    "timestamp": 3.2
+  },
+  {
+    "handwriting_detected": true,
+    "handwritten_text": "Strong OCR & Document Parsing",
+    "confidence": 0.95,
+    "frame": "frame_0018.jpg",
+    "timestamp": 3.4000000000000004
+  },
+  {
+    "handwriting_detected": false,
+    "handwritten_text": "",
+    "confidence": 0,
+    "frame": "frame_0019.jpg",
+    "timestamp": 3.6
+  },
+  {
+    "handwriting_detected": false,
+    "handwritten_text": "",
+    "confidence": 0,
+    "frame": "frame_0020.jpg",
+    "timestamp": 3.8000000000000003
+  },
+  {
+    "handwriting_detected": true,
+    "handwritten_text": "Efficient High Refresh Rate and Long Video Understanding",
+    "confidence": 0.95,
+    "frame": "frame_0021.jpg",
+    "timestamp": 4.0
+  },
+  {
+    "handwriting_detected": false,
+    "handwritten_text": "",
+    "confidence": 0,
+    "frame": "frame_0022.jpg",
+    "timestamp": 4.2
+  }
+]
