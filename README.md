@@ -6,6 +6,8 @@ This project demonstrates handwriting and text extraction from video content usi
 
 The project processes a video file to extract and analyze handwritten text from individual frames. The workflow extracts frames from the input video, analyzes each frame for handwritten content, and outputs the results in a structured JSON format.
 
+![inputs](inputs.gif)
+
 ## Project Structure
 
 ```
